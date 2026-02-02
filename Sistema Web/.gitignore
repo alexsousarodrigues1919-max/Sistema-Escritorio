@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+
+# Banco de Dados
+*.db
+*.sqlite
+*.sqlite3
+sistema_empresarial.db
+
+# Logs
+*.log
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (se usar)
+node_modules/
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Backup
+*.bak
+backup/
+
+# Temporários
+tmp/
+temp/
+*.tmp
